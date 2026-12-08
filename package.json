@@ -1,0 +1,11 @@
+{
+  "name": "claude-code-mirror",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Bootstrap package metadata for local npm workflow",
+  "license": "UNLICENSED",
+  "scripts": {
+    "build": "mkdir -p dist && cp scripts/main-shim.js dist/main.js",
+    "start": "node dist/main.js"
+  }
+}
